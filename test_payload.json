@@ -1,0 +1,15 @@
+{
+    "user_id": 1,
+    "transactions": [
+        {
+            "date": "2026-01-01",
+            "amount": 150,
+            "description": "Swiggy order #123"
+        },
+        {
+            "date": "2026-01-02",
+            "amount": 50000,
+            "description": "Salary credited"
+        }
+    ]
+}
